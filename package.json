@@ -36,7 +36,7 @@
     "@iconify-json/simple-icons": "^1.2.57",
     "@iconify-json/tabler": "^1.2.23",
     "@slidev/cli": "^52.8.0",
-    "@slidev/client": "^52.8.0",
+    "@slidev/client": "^52.9.1",
     "@slidev/theme-default": "^0.25.0",
     "@textlint-ja/textlint-rule-preset-ai-writing": "^1.6.1",
     "@types/seedrandom": "^3.0.8",
